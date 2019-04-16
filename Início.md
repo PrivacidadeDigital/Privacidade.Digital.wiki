@@ -1,1 +1,0 @@
-Primeiramente, bem-vindo(a)! Para começar, leia nosso [README.md](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/README.md) e nossas [regras de contribuição](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/CONTRIBUI%C3%87%C3%95ES.md).
