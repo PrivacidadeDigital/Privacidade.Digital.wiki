@@ -34,10 +34,17 @@ Alterações importantes podem rolar no projeto original, como a inclusão de no
      * [new branch]      orbot      -> upstream/orbot
      * [new branch]      startpage  -> upstream/startpage
     ```
-7. Agora, você pode ir pra _branch_ `privacytools.io` e fundir as modificações de `upstream/master` com ela, por exemplo. No fim das contas, `privacytools.io` estará atualizado com a _branch master_ do repositório original e então você poderá usá-lo para fundir a `master` do projeto Português com as modificações em Inglês. Alternativamente, você pode fazer esse _merge_ direto com `upstream/master`. Por exemplo:
+7. Ir pra _branch_ utilitária para fundir modificações de projeto em Inglês:
     ```
     git checkout privacytools.io (comando pra ir pra _branch_)
-    git merge upstream/master (comando pra atualizar esta _branch_ com as últimas modificações em inglês)
-    git checkout master (ir pra _branch_ com as traduções principais em Português)
-    git merge privacytools.io  (isso tentará fundir as últimas modificações do projeto original; muito provavelmente vários conflitos serão gerados e terão que ser consertados manualmente)
     ```
+8. Fundir as modificações do projeto em Inglês com o repositório privacytools.io (se tudo estiver normal, isso nunca gerará conflitos):
+    ```
+    git merge upstream/master
+    ```
+9. Aplicar as modificações que foram feitas do repositório em Inglês para as nossas modificações:
+    ```
+    git checkout master
+    git merge privacytools.io
+    ```
+10. Esse último comando provavelmente gerará conflitos que deverão ser resolvidos manualmente. Esses conflitos provavelmente conterão mais textos em Inglês que precisão ser traduzidos e atualizados no projeto em Português. Também é possível que partes do código específico ao servidor do site https://privacytools.io/ sejam conflituosos com nosso código, e neste caso também precisaremos resolver o conflito.
