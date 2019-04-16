@@ -4,7 +4,7 @@ Alterações importantes podem rolar no projeto original, como a inclusão de no
     ```
     git clone git@github.com:PrivacidadeDigital/privacidade.digital.git
     ```
-2. Construe o projeto conforme instruído em [README.md](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/README.md). No fim desta etapa você terá todas as _branches_ do projeto Português clonadas em seu repositório local.
+2. Construe o projeto conforme instruído em [README.md](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/README.md). No fim desta etapa você terá todas as _branches_ do projeto Português clonadas em seu repositório local e um site funcional.
 3. Verifique os servidores remotos atrelados ao seu repositório com `git remote -v`. O resultado deverá ser algo assim:
     ```
     origin  git@github.com:PrivacidadeDigital/privacidade.digital.git (fetch)
