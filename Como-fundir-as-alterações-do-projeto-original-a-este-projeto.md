@@ -1,4 +1,4 @@
-Alterações importantes podem rolar no projeto original, como a inclusão de novos guias, provedores, serviços, imagens, etc. Os mantenedores da tradução em Português são responsáveis por fundir o código fonte em Inglês a este repositório e fazer as devidas modificações para que tudo permaneça atualizado e traduzido. Todas as etapas descritas abaixo foram testadas no _Linux_.
+Alterações importantes podem rolar no projeto original, como a inclusão de novos guias, provedores, serviços, imagens, etc. Os mantenedores da tradução em Português são responsáveis por fundir o código fonte em Inglês a este repositório e fazer as devidas modificações para que tudo permaneça atualizado e traduzido. Todas as etapas descritas abaixo foram testadas no _Linux_. No futuro, talvez seja necessário separar esta página em várias versões de acordo com diferentes SO.
 
 1. Clone o projeto Português:
     ```
@@ -21,7 +21,7 @@ Alterações importantes podem rolar no projeto original, como a inclusão de no
     upstream        https://github.com/privacytoolsIO/privacytools.io.git (fetch)
     upstream        https://github.com/privacytoolsIO/privacytools.io.git (push)
     ```
-6. Você poderá então utilizar o comando `git fetch upstream` e todas as _branches_ do repositório do projeto em Inglês irão ser clonadas pro seu repositório inicial. Confira o resultado de exemplo:
+6. Você poderá então utilizar o comando `git fetch upstream` e todas as _branches_ do repositório Inglês irão ser clonadas pro seu repositório local. Confira o resultado de exemplo:
     ```
     remote: Enumerating objects: 25, done.
     remote: Counting objects: 100% (24/24), done.
@@ -34,17 +34,17 @@ Alterações importantes podem rolar no projeto original, como a inclusão de no
      * [new branch]      orbot      -> upstream/orbot
      * [new branch]      startpage  -> upstream/startpage
     ```
-7. Ir pra _branch_ utilitária para fundir modificações de projeto em Inglês:
+7. Agora você pode ir pra _branch_ utilitária para fundir modificações do projeto Inglês (ou pular pra etapa 9, substituindo o segundo comando por `git merge upstream/master`, mas isso não é tão seguro):
     ```
-    git checkout privacytools.io (comando pra ir pra _branch_)
+    git checkout privacytools.io
     ```
-8. Fundir as modificações do projeto em Inglês com o repositório privacytools.io (se tudo estiver normal, isso nunca gerará conflitos):
+8. Agora você pode fundir as modificações do projeto Inglês com o repositório privacytools.io (se tudo estiver normal, isso nunca gerará conflitos, mas é importante averiguar):
     ```
     git merge upstream/master
     ```
-9. Aplicar as modificações que foram feitas do repositório em Inglês para as nossas modificações:
+9. Aplique as modificações que foram feitas do repositório Inglês para nosso repositório Português:
     ```
     git checkout master
     git merge privacytools.io
     ```
-10. Esse último comando provavelmente gerará conflitos que deverão ser resolvidos manualmente. Esses conflitos provavelmente conterão mais textos em Inglês que precisão ser traduzidos e atualizados no projeto em Português. Também é possível que partes do código específico ao servidor do site https://privacytools.io/ sejam conflituosos com nosso código, e neste caso também precisaremos resolver o conflito.
+10. O comando anterior provavelmente gerará conflitos que deverão ser resolvidos manualmente. Esses conflitos provavelmente conterão mais textos em Inglês que precisão ser traduzidos e atualizados pro projeto Português. Também é possível que partes do código específico ao servidor do site https://privacytools.io/ sejam conflituosos com nosso código, por estarem em outro servidor e noutro domínio, e neste caso também precisaremos resolver o conflito.
