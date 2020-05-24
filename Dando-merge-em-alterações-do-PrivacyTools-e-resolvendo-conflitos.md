@@ -1,20 +1,20 @@
 Alterações importantes podem rolar no projeto original, como a inclusão de novos guias, provedores, serviços, imagens, etc. Os mantenedores da tradução em Português são responsáveis por fundir o código fonte em Inglês a este repositório e fazer as devidas modificações para que tudo permaneça atualizado e traduzido. Todas as etapas descritas abaixo foram testadas no _Linux_. No futuro, talvez seja necessário separar esta página em várias versões de acordo com diferentes sistemas operacionais.
 
 Etapas Iniciais
-===
+====
 
 * Certificar-se de que você tem direito de escrita no repositório. Caso não tenha, precisará fazer Pull Requests (será explicado em outra guia).
 * Certificar-se de que consegue rodar o projeto com `bundle exec jekyll serve` na sua máquina local e acessar o site localmente através do seu navegador.
 * Certificar-se de que você sabe o básico de como utilizar o Git e GitHub.
 
 Branches Fixas
-===
+====
 
 `master` é a branch padrão e a que não deve conter muitos erros, pois reflete a versão live do site.
 `up-merge` é uma branch que será usada como base para resolver conflitos resultantes do merge do projeto PrivacyTools.
 
 Clonando o Repo
-===
+====
 
 1. Clone o repo do site da iniciativa Privacidade Digital:
     ```
@@ -28,7 +28,7 @@ Clonando o Repo
     ```
 
 A Criação/Atualização da Branch up-merge (opcional)
-===
+====
 
 
 1. Adicione o repositório remoto do projeto PrivacyTools como _upstream_ (ou outro nome de sua preferência):
@@ -75,16 +75,16 @@ A Criação/Atualização da Branch up-merge (opcional)
     ```
 
 Forçando Commits com Conflitos
-===
+====
 
 Resolvendo Conflitos
-===
+====
 
 Merge das Modificações para Branch Auxiliar (opcional)
-===
+====
 
 Merge das Modificações para Branch master
-===
+====
 
 Deploy no Site
-===
+====
