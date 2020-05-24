@@ -1,20 +1,17 @@
 Alterações importantes podem rolar no projeto original, como a inclusão de novos guias, provedores, serviços, imagens, etc. Os mantenedores da tradução em Português são responsáveis por fundir o código fonte em Inglês a este repositório e fazer as devidas modificações para que tudo permaneça atualizado e traduzido. Todas as etapas descritas abaixo foram testadas no _Linux_. No futuro, talvez seja necessário separar esta página em várias versões de acordo com diferentes sistemas operacionais.
 
-Etapas Iniciais
-====
+## Etapas Iniciais
 
 * Certificar-se de que você tem direito de escrita no repositório. Caso não tenha, precisará fazer Pull Requests (será explicado em outra guia).
 * Certificar-se de que consegue rodar o projeto com `bundle exec jekyll serve` na sua máquina local e acessar o site localmente através do seu navegador.
 * Certificar-se de que você sabe o básico de como utilizar o Git e GitHub.
 
-Branches Fixas
-====
+## Branches Fixas
 
 `master` é a branch padrão e a que não deve conter muitos erros, pois reflete a versão live do site.
 `up-merge` é uma branch que será usada como base para resolver conflitos resultantes do merge do projeto PrivacyTools.
 
-Clonando o Repo
-====
+## Clonando o Repo
 
 1. Clone o repo do site da iniciativa Privacidade Digital:
     ```
@@ -27,9 +24,7 @@ Clonando o Repo
     origin  git@github.com:PrivacidadeDigital/privacidade.digital.git (push)
     ```
 
-Atualização da Branch up-merge (opcional)
-====
-
+## Atualização da Branch up-merge (opcional)
 
 1. Adicione o repositório remoto do projeto PrivacyTools como _upstream_ (ou outro nome de sua preferência):
     ```
@@ -55,38 +50,33 @@ Atualização da Branch up-merge (opcional)
      * [new branch]      orbot      -> upstream/orbot
      * [new branch]      startpage  -> upstream/startpage
     ```
-3. Atualize a branch `master` e vá para ela rodando os dois comandos abaixo:
+4. Atualize a branch `master` e vá para ela rodando os dois comandos abaixo:
     ```
     git pull origin master
     git checkout master
     ```
-4. A partir da branch `master`, vá para a branch chamada `up-merge` com o comando abaixo:
+5. A partir da branch `master`, vá para a branch chamada `up-merge` com o comando abaixo:
     ```
     git checkout up-merge
     ```
-5. Traga as atualizações da branch `master` para a `up-merge`, com o comando abaixo caso necessário (caso haja conflitos, não precisa resolver, basta fazer o commit dos mesmos de forma forçada):
+6. Traga as atualizações da branch `master` para a `up-merge`, com o comando abaixo caso necessário (caso haja conflitos, não precisa resolver, basta fazer o commit dos mesmos de forma forçada):
     ```
     git merge master
     ```
-6. Agora você pode dar merge com as modificações do PrivacyTools com a branch `up-merge` com o comando abaixo (isso provavelvemente gerará muitos conflitos, nos quais você deve ignorar por agora e fazer o commit dos mesmos de forma forçada):
+7. Agora você pode dar merge com as modificações do PrivacyTools com a branch `up-merge` com o comando abaixo (isso provavelvemente gerará muitos conflitos, nos quais você deve ignorar por agora e fazer o commit dos mesmos de forma forçada):
     ```
     git merge upstream/master
     ```
-7. Faça upload dessa atualização de conflitos para o nosso repo com o comando abaixo:
+8. Faça upload dessa atualização de conflitos para o nosso repo com o comando abaixo:
     ```
     git push origin up-merge
     ```
-Forçando Commits com Conflitos
-====
+## Forçando Commits com Conflitos
 
-Resolvendo Conflitos
-====
+## Resolvendo Conflitos
 
-Utilização de Branch Auxiliar (opcional)
-====
+## Utilização de Branch Auxiliar (opcional)
 
-Atualização da Branch master
-====
+## Atualização da Branch master
 
-Deploy no Site
-====
+## Deployment do Site
