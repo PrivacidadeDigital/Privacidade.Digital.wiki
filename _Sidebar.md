@@ -1,7 +1,8 @@
 ## Guias Básicos
 
-* [Criando Issues](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Criando-Issues) (posts para discutir/propor melhorias e problemas do site)
+* [Criando Issues](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Criando-Issues)
 * Explicação das branches fixas do nosso repositório (TO DO)
+* Explicação do sistema de releases do repositório (TO DO)
 
 ## Guias Intermediários
 
