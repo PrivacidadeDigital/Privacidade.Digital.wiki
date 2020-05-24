@@ -9,7 +9,7 @@ Depois, você pode dar uma olhada em um dos nossos artigos de guia abaixo.
 ## Guias Básicos
 
 * [Criando Issues](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Criando-Issues) (posts para discutir/propor melhorias e problemas do site)
-* [Explicação das branches fixas do nosso repositório](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Explica%C3%A7%C3%A3o-das-branches-fixas-do-reposit%C3%B3rio)
+* [Explicação das branches e fluxo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Explica%C3%A7%C3%A3o-das-branches-e-fluxo-b%C3%A1sico-de-desenvolvimento)
 * Explicação do sistema de releases do repositório (TO DO)
 
 ## Guias Intermediários
