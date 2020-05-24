@@ -4,7 +4,7 @@ Agradecemos seu interesse em ajudar-nos! Para começar, leia:
 * [Diretrizes de Contribuição](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/CONTRIBUTING.md)
 * [Código de Conduta](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/CODE_OF_CONDUCT.md)
 
-Depois, você pode dar uma olhada em um de nossos artigos de guia abaixo.
+Depois, você pode dar uma olhada em um dos nossos artigos de guia abaixo.
 
 ## Guias Básicos
 
