@@ -1,1 +1,18 @@
 Primeiramente, agradecemos seu interesse por ajudar! Para começar, leia nosso [README.md](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/README.md) e nossas [diretrizes de contribuição](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/CONTRIBUTING.md).
+
+Depois, você pode dar uma olhada em um de nossos artigos de guia abaixo sobre como ajudar neste repositório.
+
+## Guias Básicos
+
+* [Criando Issues](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Criando-Issues) (posts para discutir/propor melhorias e problemas do site)
+* Explicação das branches fixas do nosso repositório
+
+## Guias Intermediários
+
+* Criando Pull Requests
+
+## Guias Avançados
+
+* Atualizar branch de conflitos entre nosso projeto e o PrivacyTools
+* Resolvendo conflitos
+* Deployment do site (guia ainda não foi criado)
