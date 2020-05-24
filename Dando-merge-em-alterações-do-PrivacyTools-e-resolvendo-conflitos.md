@@ -27,7 +27,7 @@ Clonando o Repo
     origin  git@github.com:PrivacidadeDigital/privacidade.digital.git (push)
     ```
 
-A Criação/Atualização da Branch up-merge (opcional)
+Atualização da Branch up-merge (opcional)
 ====
 
 
