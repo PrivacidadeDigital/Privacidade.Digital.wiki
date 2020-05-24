@@ -82,10 +82,10 @@ Forçando Commits com Conflitos
 Resolvendo Conflitos
 ====
 
-Merge das Modificações para Branch Auxiliar (opcional)
+Utilização de Branch Auxiliar (opcional)
 ====
 
-Merge das Modificações para Branch master
+Atualização da Branch master
 ====
 
 Deploy no Site
