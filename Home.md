@@ -5,7 +5,7 @@ Depois, você pode dar uma olhada em um de nossos artigos de guia abaixo sobre c
 ## Guias Básicos
 
 * [Criando Issues](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Criando-Issues) (posts para discutir/propor melhorias e problemas do site)
-* Explicação das branches fixas do nosso repositório (TO DO)
+* [Explicação das branches fixas do nosso repositório](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Explica%C3%A7%C3%A3o-das-branches-fixas-do-reposit%C3%B3rio)
 * Explicação do sistema de releases do repositório (TO DO)
 
 ## Guias Intermediários
