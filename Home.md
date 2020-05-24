@@ -1,4 +1,8 @@
-Primeiramente, agradecemos seu interesse por ajudar! Para começar, leia nosso [README.md](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/README.md) e nossas [diretrizes de contribuição](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/CONTRIBUTING.md).
+Primeiramente, agradecemos seu interesse por ajudar! Para começar, leia:
+
+* [README.md](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/README.md)
+* [Diretrizes de Contribuição](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/CONTRIBUTING.md).
+* [Código de Conduta](https://github.com/PrivacidadeDigital/privacidade.digital/blob/master/.github/CODE_OF_CONDUCT.md)
 
 Depois, você pode dar uma olhada em um de nossos artigos de guia abaixo sobre como ajudar neste repositório.
 
