@@ -1,4 +1,4 @@
-[Voltar para Home](https://github.com/PrivacidadeDigital/privacidade.digital/wiki)
+[Home](https://github.com/PrivacidadeDigital/privacidade.digital/wiki)
 
 ### Contato
 
