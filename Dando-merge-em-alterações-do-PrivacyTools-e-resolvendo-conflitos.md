@@ -55,25 +55,27 @@ A Criação/Atualização da Branch up-merge (opcional)
      * [new branch]      orbot      -> upstream/orbot
      * [new branch]      startpage  -> upstream/startpage
     ```
-3. Atualize a branch `master` e vá para ela:
+3. Atualize a branch `master` e vá para ela rodando os dois comandos abaixo:
     ```
     git pull origin master
     git checkout master
     ```
-4. A partir da branch `master`, vá para a branch chamada `up-merge`:
+4. A partir da branch `master`, vá para a branch chamada `up-merge` com o comando abaixo:
     ```
     git checkout up-merge
     ```
-5. Traga as atualizações da branch `master` para a `up-merge`, caso necessário:
+5. Traga as atualizações da branch `master` para a `up-merge`, com o comando abaixo caso necessário (caso haja conflitos, não precisa resolver, basta fazer o commit dos mesmos de forma forçada):
     ```
     git merge master
     ```
-(Caso haja conflitos, não precisa resolver, basta fazer o commit dos mesmos de forma forçada)
-6. Agora você pode dar merge com as modificações do PrivacyTools com a branch `up-merge` (isso provavelvemente gerará muitos conflitos, nos quais você deve ignorar por agora e fazer o commit dos mesmos de forma forçada):
+6. Agora você pode dar merge com as modificações do PrivacyTools com a branch `up-merge` com o comando abaixo (isso provavelvemente gerará muitos conflitos, nos quais você deve ignorar por agora e fazer o commit dos mesmos de forma forçada):
     ```
     git merge upstream/master
     ```
-
+7. Faça upload dessa atualização de conflitos para o nosso repo com o comando abaixo:
+    ```
+    git push origin up-merge
+    ```
 Forçando Commits com Conflitos
 ====
 
