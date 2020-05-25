@@ -1,6 +1,6 @@
 Existem duas branches consideradas fixas no repositório do site: a `master` e a `conflitos-pendentes`, o restante fica a critério dos colaboradores. Quanto mais colaboradores, maior é a necessidade de criar branches adicionais para o organizar trabalho e evitar conflitos desnecessários.
 
-Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no fluxo básico de desenvolvimento do site.
+Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no ciclo básico de desenvolvimento do site.
 
 ## Branch `master` ([link](https://github.com/PrivacidadeDigital/privacidade.digital/tree/master))
 
