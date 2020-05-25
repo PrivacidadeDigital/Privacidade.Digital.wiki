@@ -8,7 +8,7 @@ Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no
 
 ## Branch `conflitos-pendentes` ([link](https://github.com/PrivacidadeDigital/privacidade.digital/tree/conflitos-pendentes))
 
-É a branch onde existem conflitos que precisam ser resolvidos antes de ser mesclada à master. Muito provavelmente haverá nela textos a serem traduzidos do Inglês, provenientes do projeto PrivacyTools. Os conflitos também não se limitarão ao conteúdo: também poderá ter conflitos de arquivo, imagens, e código-fonte, por exemplo.
+É a branch onde existem conflitos que precisam ser resolvidos antes de ser mesclada à master. Muito provavelmente haverá nela textos a serem traduzidos do Inglês, provenientes do projeto PrivacyTools. Os conflitos também não se limitarão ao conteúdo: também poderá existir conflitos de arquivo, imagens, e código-fonte, por exemplo.
 
 ### Ciclo Básico de Desenvolvimento
 
