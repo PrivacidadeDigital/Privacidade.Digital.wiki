@@ -16,4 +16,4 @@ Os releases pós `v2.0-beta` são dedicados a manter o site atualizado em relaç
 
 ## Futuro
 
-Alguns de nossos planos para o futuro pode ser visto através da [lista de releases](https://github.com/PrivacidadeDigital/privacidade.digital/releases) do repositório, [milestones](https://github.com/PrivacidadeDigital/privacidade.digital/milestones) e [issues](https://github.com/PrivacidadeDigital/privacidade.digital/issues).
+Alguns de nossos planos para o futuro podem ser vistos através da [lista de releases](https://github.com/PrivacidadeDigital/privacidade.digital/releases) do repositório, [milestones](https://github.com/PrivacidadeDigital/privacidade.digital/milestones) e [issues](https://github.com/PrivacidadeDigital/privacidade.digital/issues).
