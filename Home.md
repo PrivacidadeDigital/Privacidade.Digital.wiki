@@ -6,4 +6,4 @@ Agradecemos seu interesse em ajudar-nos! Para começar, leia:
 
 Depois, você pode dar uma olhada em um dos nossos guias, cujos links estão no menu lateral.
 
-Nota: Para total entendimento, é necessário conhecimento prévio em Git e GitHub. Existem muitos tutoriais simples na internet que auxiliam nessa questão, e provavelmente iremos fazer alguma página desta wiki com resumos básicos do assunto em breve.
+Nota: Para total entendimento, é necessário conhecimento prévio em Git e GitHub.
