@@ -1,8 +1,8 @@
 ## Guias Básicos
 
 * [Criando Issues](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Criando-Issues)
-* [Explicação das branches e ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Explica%C3%A7%C3%A3o-das-branches-e-ciclo-b%C3%A1sico-de-desenvolvimento)
-* Explicação do sistema de releases do repositório (TO DO)
+* [Ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
+* Releases do repositório (TO DO)
 
 ## Guias Intermediários
 
