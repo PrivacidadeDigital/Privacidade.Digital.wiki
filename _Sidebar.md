@@ -2,7 +2,7 @@
 
 * [Criando Issues](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Criando-Issues)
 * [Ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
-* Releases do repositório (TO DO)
+* [Releases do repositório](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Releases-do-reposit%C3%B3rio)
 
 ## Guias Intermediários
 
@@ -10,6 +10,6 @@
 
 ## Guias Avançados
 
-* Atualizar branch de conflitos entre nosso projeto e o PrivacyTools (TO DO)
-* Resolvendo conflitos (TO DO)
-* Deployment do site (TO DO)
+* Atualizar branch de conflitos entre nosso projeto e o PrivacyTools
+* Resolvendo conflitos
+* Deployment do site
