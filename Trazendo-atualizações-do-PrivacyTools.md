@@ -27,11 +27,16 @@
     ```
     git pull origin conflitos-pendentes
     ```
-7. Vá para a branch `conflitos-pendentes` com o seguinte comadno: 
+7. Vá para a branch `conflitos-pendentes` com o seguinte comando: 
     ```
     git checkout conflitos-pendentes
     ```
-8. Faça o merge com a branch master do projeto PrivacyTools com o seguinte comando: 
+8. Faça o merge com a branch `master` do nosso projeto e atualize o repositório remoto com os seguintes comandos (esse comando não deveria gerar conflitos, mas se gerar entre em contato com outro membro do time):
+    ```
+    git merge master
+    git push origin conflitos-pendentes
+    ```
+8. Faça o merge com a branch master do projeto PrivacyTools com o seguinte comando (deve gerar muitos conflitos): 
     ```
     git merge upstream/master
     ```
@@ -40,13 +45,13 @@
 11. Você verá os conflitos gerados pelo merge anterior. Selecine "Stage all changes". Caso ocorra perguntas sobre arquivos deletados, sempre selecione "Keep Their Version" ou "Keep Our Version".
 12. Faça um commit com o seguinte comando: 
     ```
-    git commit -m "Traz conflitos do PrivacyTools"
+    git commit -m "Traz mudanças do PrivacyTools (conflitos)"
     ```
 13. Faça upload do seu commit para o repositório remoto com o seguinte comando:
     ```
     git push origin conflitos-pendentes
     ```
 
-Pronto, agora a branch `conflitos-pendentes` está atualizada com as últimas atualizações do PrivacyTools. Agora é preciso resolver os conflitos da branch, e atualizar o site para que depois levar essas mudanças para a branch `master` e atualizar o site.
+Pronto, agora a branch `conflitos-pendentes` está atualizada com as últimas mudanças do PrivacyTools. Mas essas mudanças ainda não foram devidamente adaptadas para o nosso próprio projeto, então agora é preciso resolver os conflitos da branch, traduzir textos e revisar arquivos, para só depois levar o resultado para a branch `master`.
 
 
