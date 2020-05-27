@@ -10,6 +10,6 @@
 
 ## Guias Avançados
 
-* Atualizar branch de conflitos entre nosso projeto e o PrivacyTools
+* [Trazendo atualizações do PrivacyTools](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Trazendo-atualiza%C3%A7%C3%B5es-do-PrivacyTools) 
 * Resolvendo conflitos
 * Deployment do site
