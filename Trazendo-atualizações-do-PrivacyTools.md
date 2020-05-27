@@ -40,8 +40,8 @@
     ```
     git merge upstream/master
     ```
-9. Abra o diretório do repositório com o vscode/vscodium e abra a view de SCM conforme imagem abaixo (View > SCM)
-10. Vá para branch `conflitos-pendentes` através das ferramentas git do vscode/vscodium conforme imagem abaixo
+9. Abra o diretório do repositório com o vscode/vscodium e abra a view de SCM (View > SCM, captura de tela em breve).
+10. Vá para branch `conflitos-pendentes` através das ferramentas git do vscode/vscodium (captura de tela em breve).
 11. Você verá os conflitos gerados pelo merge anterior. Selecine "Stage all changes". Caso ocorra perguntas sobre arquivos deletados, sempre selecione "Keep Their Version" ou "Keep Our Version".
 12. Faça um commit com o seguinte comando: 
     ```
