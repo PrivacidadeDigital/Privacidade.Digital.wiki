@@ -7,11 +7,11 @@
 ## Procedimento
 
 1. Abra o terminal no diretório onde o repositório do site foi clonado. 
-2. Vá para a branch master com o seguinte comando: 
+2. Vá para a branch `master` com o seguinte comando: 
     ```
     git checkout master
     ```
-3. Certifique-se de que a branch master esteja atualizada com o seguinte comando: 
+3. Certifique-se de que a branch `master` esteja atualizada com o seguinte comando: 
     ```
     git pull origin master
     ```
@@ -23,11 +23,11 @@
     ```
     git fetch upstream
     ```
-6. Certifique-se de que a branch conflitos-pendentes esteja atualizada com o seguinte comando: 
+6. Certifique-se de que a branch `conflitos-pendentes` esteja atualizada com o seguinte comando: 
     ```
     git pull origin conflitos-pendentes
     ```
-7. Vá para a banch conflitos-pendentes com o seguinte comadno: 
+7. Vá para a branch `conflitos-pendentes` com o seguinte comadno: 
     ```
     git checkout conflitos-pendentes
     ```
@@ -36,13 +36,13 @@
     git merge upstream/master
     ```
 9. Abra o diretório do repositório com o vscode/vscodium e abra a view de SCM conforme imagem abaixo (View > SCM)
-10. Vá para branch conflitos-pendentes através das ferramentas git do vscode/vscodium conforme imagem abaixo
+10. Vá para branch `conflitos-pendentes` através das ferramentas git do vscode/vscodium conforme imagem abaixo
 11. Você verá os conflitos gerados pelo merge anterior. Selecine "Stage all changes". Caso ocorra perguntas sobre arquivos deletados, sempre selecione "Keep Their Version" ou "Keep Our Version".
 12. Faça um commit com o seguinte comando: 
     ```
     git commit -m "Traz conflitos do PrivacyTools"
     ```
-13. Faça upload do seu commit para o repositório remoteo:
+13. Faça upload do seu commit para o repositório remoto com o seguinte comando:
     ```
     git push origin conflitos-pendentes
     ```
