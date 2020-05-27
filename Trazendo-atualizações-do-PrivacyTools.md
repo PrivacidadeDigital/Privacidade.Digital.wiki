@@ -7,15 +7,30 @@
 ## Procedimento
 
 1. Abra o terminal no diretório onde o repositório do site foi clonado. 
-2. Vá para a branch master com o seguinte comando: `git checkout master`
-3. Certifique-se de que a branch master esteja atualizada com o seguinte comando: `git pull origin master`
+2. Vá para a branch master com o seguinte comando: 
+    ```
+    git checkout master
+    ```
+3. Certifique-se de que a branch master esteja atualizada com o seguinte comando: 
+    ```
+    git pull origin master
+    ```
 4. Adicione o repositório remoto do PrivacyTools ao seu repositório local com o seguinte comando:
     ```
     git remote add upstream https://github.com/privacytoolsIO/privacytools.io.git
     ```
-5. Traga as branches do repositório PrivacyTools para sua máquina local com o seguinte comando: `git fetch upstream`
-6. Certifique-se de que a branch conflitos-pendentes esteja atualizada com o seguinte comando: `git pull origin conflitos-pendentes`
-7. Vá para a banch conflitos-pendentes com o seguinte comadno: `git checkout conflitos-pendentes`
+5. Traga as branches do repositório PrivacyTools para sua máquina local com o seguinte comando: 
+    ```
+    git fetch upstream
+    ```
+6. Certifique-se de que a branch conflitos-pendentes esteja atualizada com o seguinte comando: 
+    ```
+    git pull origin conflitos-pendentes
+    ```
+7. Vá para a banch conflitos-pendentes com o seguinte comadno: 
+    ```
+    git checkout conflitos-pendentes
+    ```
 8. Faça o merge com a branch master do projeto PrivacyTools com o seguinte comando: 
     ```
     git merge upstream/master
