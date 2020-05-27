@@ -1,6 +1,6 @@
 ## Requisitos Mínimos
 
-* Ambiente desenvolvimento funcional.
+* Ambiente de desenvolvimento funcional.
 * vscode ou vscodium com a extensão GitLens.
 * Direitos de escrita no repositório (write access). Isso significa que somente membros do [time de colaboradores frequentes](https://github.com/orgs/PrivacidadeDigital/people) poderão completar este guia.
 
