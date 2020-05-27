@@ -7,9 +7,9 @@
 ## Guias Intermediários
 
 * Criando Pull Requests
+* Resolvendo conflitos
 
 ## Guias Avançados
 
 * [Trazendo atualizações do PrivacyTools](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Trazendo-atualiza%C3%A7%C3%B5es-do-PrivacyTools) 
-* Resolvendo conflitos
 * Deployment do site
