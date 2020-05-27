@@ -4,7 +4,7 @@
 * vscode ou vscodium com a extensão GitLens.
 * Direitos de escrita no repositório (write access). Isso significa que somente membros do [time de colaboradores frequentes](https://github.com/orgs/PrivacidadeDigital/people) poderão completar este guia.
 
-## Etapas Iniciais
+## Procedimento
 
 1. Abra o terminal no diretório onde o repositório do site foi clonado. 
 2. Vá para a branch master com o seguinte comando: `git checkout master`
