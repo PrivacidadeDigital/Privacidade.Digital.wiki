@@ -23,3 +23,5 @@ Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no
 Nota 1: O passo 3 é recomendado para iniciantes que desejam ajudar o projeto, e também é o passo mais importante e trabalhoso do ciclo.
 
 Nota 2: O procedimento dos passos 1-2 é descrito no guia [Trazendo atualizações do PrivacyTools](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Trazendo-atualiza%C3%A7%C3%B5es-do-PrivacyTools).
+
+Nota 3: o procedimento dos passos 3-4 é descrito no guia [Resolvendo conflitos](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Resolvendo-conflitos).
