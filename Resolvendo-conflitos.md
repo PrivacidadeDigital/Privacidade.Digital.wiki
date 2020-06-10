@@ -8,7 +8,7 @@ Após os passos 1-2 do ciclo, a branch `conflitos-pendentes` estará cheia de co
 
 ### Exemplo 1
 
-Você irá encontrar conflitos, como na imagem abaixo (linhas 32-36 do código).
+Linhas 32-36 do código na imagem abaixo.
 
 [![Screenshot-from-2020-06-10-19-06-09.png](https://i.postimg.cc/TYShPYLV/Screenshot-from-2020-06-10-19-06-09.png)](https://postimg.cc/rK1qnT9s)
 
