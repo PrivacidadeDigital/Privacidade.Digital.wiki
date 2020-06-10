@@ -27,9 +27,9 @@ Linhas 32-36 do código na imagem abaixo.
 
 [![Screenshot-from-2020-06-10-19-06-09.png](https://i.postimg.cc/TYShPYLV/Screenshot-from-2020-06-10-19-06-09.png)](https://postimg.cc/rK1qnT9s)
 
-A primeira parte do conflito representa o código com nossas modificações, e a segunda parte representa o código vindo do repositório PrivacyTools que gerou o conflito. Precisamos decidir se o código novo trás novidades, modificar nossa parte, e acabar com o conflito.
+A parte verde do conflito representa o código atual do Privacidade Digital, e a parte azul representa o código vindo do repositório PrivacyTools que gerou o conflito. Precisamos decidir se o código novo trás novidades úteis e caso traga, deveremos modificar a parte verde e adotá-la.
 
-Nesse caso, iremos manter nossas modificações, porque o título "Team Members" não trás nenhuma mudança necessária nesse caso. Então iremos clicar em Accept Current Change.
+Nesse caso, nós não iremos modificar nenhum conteúdo, porque a parte azul não trás nada de novo ou importante. Então iremos clicar em Accept Current Change sem fazer nenhuma outra modificação.
 
 [![Screenshot-from-2020-06-10-19-24-24.png](https://i.postimg.cc/13jdT2d5/Screenshot-from-2020-06-10-19-24-24.png)](https://postimg.cc/PC1Kv3hB)
 
