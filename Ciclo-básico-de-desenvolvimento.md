@@ -10,7 +10,7 @@ Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no
 
 É a branch onde existem conflitos que precisam ser resolvidos antes de ser mesclada à master. Muito provavelmente haverá nela textos a serem traduzidos do Inglês, provenientes do projeto PrivacyTools. Os conflitos também não se limitarão ao conteúdo, podendo existir conflitos de arquivo, imagens, e partes técnicas do código-fonte, por exemplo.
 
-### Ciclo Básico de Desenvolvimento
+## Passos do Ciclo Básico de Desenvolvimento
 
 1. Uma vez que a branch `conflitos-pendentes` esteja atualizada com a branch `master`, modificações feitas no [repositório PrivacyTools](https://github.com/privacytools/privacytools.io/tree/master) são trazidas para a branch `conflitos-pendentes`, gerando inúmeros conflitos e textos a serem traduzidos do Inglês para o Português. 
 2. Commits devem ser feitos, forçando a inclusão desses conflitos na branch `conflitos-pendentes`.
