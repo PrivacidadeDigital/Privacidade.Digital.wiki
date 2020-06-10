@@ -1,7 +1,7 @@
 ## Requisitos Mínimos
 
 * Ambiente de desenvolvimento funcional.
-* vscode ou vscodium com a extensão GitLens.
+* Visual Studio Code ou VSCodium com a extensão GitLens.
 * Direitos de escrita no repositório (write access). Isso significa que somente membros do [time de colaboradores frequentes](https://github.com/orgs/PrivacidadeDigital/people) poderão completar este guia.
 
 ## Procedimento
@@ -31,7 +31,7 @@
     ```
     git checkout conflitos-pendentes
     ```
-8. Faça o merge com a branch `master` do nosso projeto e atualize o repositório remoto com os seguintes comandos (esse comando não deveria gerar conflitos, mas se gerar entre em contato com outro membro do time):
+8. Faça o merge com a branch `master` do nosso projeto e atualize o repositório remoto com os seguintes comandos (esses comandos não devem gerar conflitos, mas se gerar entre em contato com outro membro do time caso não consiga resolver):
     ```
     git merge master
     git push origin conflitos-pendentes
