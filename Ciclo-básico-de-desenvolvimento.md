@@ -20,6 +20,8 @@ Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no
 6. Colaboradores com acesso ao servidor poderão rodar um script de deployment, para que as modificações da `master` sejam refletidas no site.
 7. O ciclo de desenvolvimento se reinicia. Idealmente, este ciclo deve ser feito no mínimo 1 vez por mês para que o site se mantenha bem atualizado. No entanto não é fácil alcançar manter esse ritmo.
 
+### Dicas e Guias
+
 * O passo 3 é recomendado para iniciantes que desejam ajudar o projeto, e também é o passo mais importante e trabalhoso do ciclo.
 * O procedimento dos passos 1-2 é descrito no guia [Trazendo atualizações do PrivacyTools](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Trazendo-atualiza%C3%A7%C3%B5es-do-PrivacyTools).
 * O procedimento dos passos 3-4 é descrito no guia [Resolvendo conflitos](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Resolvendo-conflitos).
