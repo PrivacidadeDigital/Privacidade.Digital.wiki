@@ -17,9 +17,9 @@
 
 ### Dicas
 
-* Você não poderá rodar seu site localmente na branch conflitos-pendentes, a menos que você tenha terminado de resolver todos os conflitos. No entanto, caso você tente rodar o site com `bundle exec jekyll serve`, você receberá erros no terminal que podem te indicar onde estão certos conflitos, caso esteja difícil de achar.
+* Você não poderá rodar o site localmente enquanto modifica a branch conflitos-pendentes, a menos que você tenha terminado de resolver todos os conflitos. No entanto, tentar rodar o site com `bundle exec jekyll serve` pode ser útil, pois você receberá erros no terminal que podem te indicar onde estão certos conflitos, caso esteja difícil localizá-los.
 * Mantenha aberto em seu navegador [o site do Privacidade Digital](https://www.privacidade.digital) e [o site do PrivacyTools](https://www.privacytools.io) para que você possa comparar a versão atual de ambos.
-* Mantenha uma cópia local do repositório e o abra em outra janela do VSCode/VSCodium, mas na branch master. Dessa forma você poderá rodar o site localmente e abri-lo em seu navegador. Também poderá fazer modificações rápidas e ver seus resultados no navegador, para testar antes de modificar pra valer pela outra janela.
+* Mantenha uma cópia local do repositório e o abra em outra janela do VSCode/VSCodium, mas na branch master. Dessa forma você poderá rodar o site localmente e abri-lo em seu navegador. Dessa forma, você poderá fazer modificações rápidas e ver seus resultados no navegador, para testar antes de modificar pra valer pela outra janela.
 
 ### Exemplo 1
 
