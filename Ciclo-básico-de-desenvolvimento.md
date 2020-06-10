@@ -18,7 +18,7 @@ Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no
 4. Após um tempo de trabalho no passo anterior, a branch `conflitos-pendentes` ficará sem conflitos! Um trabalho de revisão deverá ser feito nesta branch, para ver se o site está funcionando, bem traduzido e com os arquivos de imagem corretos.
 5. Uma vez que os conflitos sejam resolvidos e os arquivos revisados, os colaboradores devem mesclar as modificações de `conflitos-pendentes` com a branch `master`.
 6. Colaboradores com acesso ao servidor poderão rodar um script de deployment, para que as modificações da `master` sejam refletidas no site.
-7. O ciclo de desenvolvimento se reinicia. Idealmente, este ciclo deve ser feito no mínimo 1 vez por mês para que o site se mantenha bem atualizado. No entanto não é fácil alcançar esse ritmo, por isso precisamos de ajuda.
+7. O ciclo de desenvolvimento se reinicia. Idealmente, este ciclo deve ser feito no mínimo 1 vez por mês para que o site se mantenha bem atualizado. No entanto não é fácil alcançar manter esse ritmo.
 
 Nota 1: O passo 3 é recomendado para iniciantes que desejam ajudar o projeto, e também é o passo mais importante e trabalhoso do ciclo.
 
