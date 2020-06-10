@@ -42,8 +42,9 @@
     ```
 9. Abra o diretório do repositório com o vscode/vscodium e abra a view de SCM (View > SCM).
     [![Screenshot-from-2020-05-26-20-59-50.png](https://i.postimg.cc/wxf2nFsH/Screenshot-from-2020-05-26-20-59-50.png)](https://postimg.cc/jCfy7HXk)
-10. Vá para branch `conflitos-pendentes` através das ferramentas git do vscode/vscodium (More Actions > Checkout to > conflitos-pendentes).
+10. Vá para branch `conflitos-pendentes` através das ferramentas git do vscode/vscodium (More Actions > Checkout to > conflitos-pendentes.
     [![Screenshot-from-2020-05-26-21-01-09.png](https://i.postimg.cc/m2KwgDw5/Screenshot-from-2020-05-26-21-01-09.png)](https://postimg.cc/CzHDvw9G)
+    [![Screenshot-from-2020-05-26-21-01-24.png](https://i.postimg.cc/GpCxv56P/Screenshot-from-2020-05-26-21-01-24.png)](https://postimg.cc/JspXLPrt)
 11. Você verá os conflitos gerados pelo merge anterior. Selecine "Stage all changes". Caso ocorra perguntas sobre arquivos deletados, sempre selecione "Keep Their Version" ou "Keep Our Version".
 12. Faça um commit com o seguinte comando: 
     ```
