@@ -9,7 +9,7 @@
 * Caso você mesmo tenha realizado os passos 1-2, talvez você saiba exatamente quais arquivos você deve modificar e não precisará visitá-los um por um.
 * O conflito estará visualmente representado no VSCode/VSCodium: a parte verde é o código que já estava no Privacidade Digital e a parte azul é o código do PrivacyTools que entrou em conflito com o nosso.
 
-### Acima do conflito, haverá algumas opções como:
+### Opções do VSCode/VSCodium (acima de cada conflito):
 * Accept Current Change: Desconsidera a parte azul (PrivacyTools) e mantém a parte verde (nosso código antigo).
 * Accept Incoming Change: Desconsidera a parte verde (nosso código) e aceita o azul (PrivacyTools). Repare que muito provavelmente, você precisará traduzir a parte azul antes de prosseguir.
 * Accept Both Changes: aceitar ambas as partes (não recomendado).
