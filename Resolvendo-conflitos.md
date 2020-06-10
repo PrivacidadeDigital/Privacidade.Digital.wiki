@@ -4,7 +4,22 @@
 
 ## No [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
 
-Após os passos 1-2 do ciclo, a branch `conflitos-pendentes` estará cheia de conflitos e textos em Inglês. Você deve visitar os arquivos um por um para verificar se existe textos em Inglês. Caso você mesmo tenha realizado os passos 1-2, talvez você saiba exatamente quais arquivos você deve modificar e não precisará visitá-los um por um.
+* Após os passos 1-2 do ciclo, a branch `conflitos-pendentes` estará cheia de conflitos e textos em Inglês. 
+* Você deve visitar os arquivos um por um para verificar se existe textos em Inglês, erros, e conflitos. 
+* Caso você mesmo tenha realizado os passos 1-2, talvez você saiba exatamente quais arquivos você deve modificar e não precisará visitá-los um por um.
+* O conflito estará visualmente representado no VSCode/VSCodium: a parte verde é o código que já estava no Privacidade Digital e a parte azul é o código do PrivacyTools que entrou em conflito com o nosso.
+
+### Acima do conflito, haverá algumas opções como:
+* Accept Current Change: Desconsidera a parte azul (PrivacyTools) e mantém a parte verde (nosso código antigo).
+* Accept Incoming Change: Desconsidera a parte verde (nosso código) e aceita o azul (PrivacyTools). Repare que muito provavelmente, você precisará traduzir a parte azul antes de prosseguir.
+* Accept Both Changes: aceitar ambas as partes (não recomendado).
+* Compare Changes: compara ambas as partes, para sua referência.
+
+### Dicas
+
+* Você não poderá rodar seu site localmente na branch conflitos-pendentes, a menos que você tenha terminado de resolver todos os conflitos. No entanto, caso você tente rodar o site com `bundle exec jekyll serve`, você receberá erros no terminal que podem te indicar onde estão certos conflitos, caso esteja difícil de achar.
+* Mantenha aberto em seu navegador [o site do Privacidade Digital](https://www.privacidade.digital) e [o site do PrivacyTools](https://www.privacytools.io) para que você possa comparar a versão atual de ambos.
+* Mantenha uma cópia local do repositório e o abra em outra janela do VSCode/VSCodium, mas na branch master. Dessa forma você poderá rodar o site localmente e abri-lo em seu navegador. Também poderá fazer modificações rápidas e ver seus resultados no navegador, para testar antes de modificar pra valer pela outra janela.
 
 ### Exemplo 1
 
@@ -18,4 +33,4 @@ Nesse caso, iremos manter nossas modificações, porque o título "Team Members"
 
 [![Screenshot-from-2020-06-10-19-24-24.png](https://i.postimg.cc/13jdT2d5/Screenshot-from-2020-06-10-19-24-24.png)](https://postimg.cc/PC1Kv3hB)
 
-O código será atualizado e a modificação do PrivacyTools foi desconsiderada, sem nem precisarmos modificar nenhum conteúdo.
+Conflito resolvido!
