@@ -7,7 +7,7 @@
 ## Guias Intermediários
 
 * Criando Pull Requests
-* Resolvendo conflitos
+* [Resolvendo conflitos](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Resolvendo-conflitos)
 
 ## Guias Avançados
 
