@@ -2,7 +2,7 @@
 
 * Visual Studio Code (VSCode) ou VSCodium com extensão GitLens.
 
-## Passo 3 do [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
+## Resolvendo conflitos e traduções (passo 3 do [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
 
 * Após os passos 1-2 do ciclo, a branch `conflitos-pendentes` estará cheia de conflitos e textos em Inglês. 
 * **Caso não tenha acesso de escrita ao repositório, faça um fork do repo antes de prosseguir, e siga o guia fazendo as modificações no fork**.
