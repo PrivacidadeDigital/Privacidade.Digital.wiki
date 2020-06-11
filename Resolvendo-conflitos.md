@@ -22,7 +22,13 @@
 * Mantenha aberto em seu navegador [o site do Privacidade Digital](https://www.privacidade.digital) e [o site do PrivacyTools](https://www.privacytools.io) para que você possa comparar a versão atual de ambos.
 * Mantenha uma cópia local do repositório e o abra em outra janela do VSCode/VSCodium, mas na branch master. Dessa forma você poderá rodar o site localmente e abri-lo em seu navegador. Poderá então fazer modificações rápidas e ver seus resultados no navegador, para testar antes de modificar de verdade na outra janela.
 
-### Exemplo 1
+### Commits
+
+Você devia fazer commits conforme avança seu progresso nesse passo. Uma sugestão é fazer 1 commit por arquivo traduzido/consertado, mas isso vai de cada um. O importante é separar os commits por ações não tão grandes, e seguir a convensão de que a mensagem do commit deve estar em Português e no tempo verbal presente do indicativo, omitindo o sujeito. Dessa forma a mensagem do commit indica o que o commit faz. Exemplos de mensagem de commit: "Resolve conflitos na página Sobre do site"; "Traduz seção sobre gerenciadores de senha"; "Apaga imagens desnecessárias".
+
+Após fazer o commit, você pode atualizar o repositório remoto com `git push origin conflitos-pendentes`. Deve fazer isso até todos os conflitos do projeto serem resolvidos e você poder rodar o site localmente na branch conflitos-pendentes.
+
+### Exemplo 1 de Resolução de Conflito 
 
 Linhas 32-36 do código na imagem abaixo.
 
@@ -35,3 +41,9 @@ Nesse caso, nós não iremos modificar nenhum conteúdo, porque a parte azul nã
 [![Screenshot-from-2020-06-10-19-24-24.png](https://i.postimg.cc/13jdT2d5/Screenshot-from-2020-06-10-19-24-24.png)](https://postimg.cc/PC1Kv3hB)
 
 Conflito resolvido! Mas repare que nesse mesmo arquivo, há mais conflitos. Idealmente, iremos resolver todos os conflitos num arquivo antes de fazer um commit e partir para o próximo arquivo. Mas para razões de tempo e para esta guia, irei fazer o commit desse conflito resolvido para que você dê uma olhada: [commit 129a5501b42d8e3f7d4dc2d1c0ea3c9a8453e259](https://github.com/PrivacidadeDigital/privacidade.digital/commit/129a5501b42d8e3f7d4dc2d1c0ea3c9a8453e259). Tentarei fazer o mesmo nos próximos exemplos.
+
+## Passo 4 do [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
+
+Quando você resolver todos os conflitos e conseguir o rodar o site localmente, deve revisar todos os arquivos e seções do site, verificando se tudo parece bom pelo navegador também. Não sinta que esse passo é desnecessário, pois é o que vai fazer com que nosso site permaneça detalhadamente bem feito. Peça ajuda de outros membros e colaboradores, ou até mesmo de pessoas que você conheça e seriam boas de revisar textos e/ou código web.
+
+Após a revisão, você deve prosseguir para o próximo passo do ciclo básico de desenvolvimento.
