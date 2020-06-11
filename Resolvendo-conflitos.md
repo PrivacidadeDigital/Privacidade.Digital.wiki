@@ -48,7 +48,7 @@ Nesse caso, nós não iremos modificar nenhum conteúdo, porque a parte azul nã
 
 Conflito resolvido! Mas repare que nesse mesmo arquivo, há mais conflitos. Idealmente, iremos resolver todos os conflitos num arquivo antes de fazer um commit e partir para o próximo arquivo. Mas para razões de tempo e para esta guia, irei fazer o commit desse conflito resolvido para que você dê uma olhada: [commit 129a5501b42d8e3f7d4dc2d1c0ea3c9a8453e259](https://github.com/PrivacidadeDigital/privacidade.digital/commit/129a5501b42d8e3f7d4dc2d1c0ea3c9a8453e259). Tentarei fazer o mesmo nos próximos exemplos.
 
-## Passo 4 do [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
+## Revisão geral do projeto (passo 4 do [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento))
 
 Quando você resolver todos os conflitos e conseguir rodar o site localmente, deve revisar todos os arquivos e seções do site, verificando se tudo parece bom pelo navegador também. Não sinta que esse passo é desnecessário, pois é o que vai fazer com que nosso site permaneça detalhadamente bem feito. Peça ajuda de outros membros e colaboradores, ou até mesmo de pessoas que você conheça e seriam boas de revisar textos e/ou código web.
 
