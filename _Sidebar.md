@@ -6,8 +6,9 @@
 
 ## Guias Intermediários
 
-* Criando Pull Requests
+* Criando Fork do Repositório
 * [Resolvendo conflitos](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Resolvendo-conflitos)
+* Criando Pull Requests
 
 ## Guias Avançados
 
