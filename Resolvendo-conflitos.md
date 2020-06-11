@@ -28,6 +28,12 @@ Você devia fazer commits conforme avança seu progresso nesse passo. Uma sugest
 
 Após fazer o commit, você pode atualizar o repositório remoto com `git push origin conflitos-pendentes`. Deve fazer isso até todos os conflitos do projeto serem resolvidos e você poder rodar o site localmente na branch conflitos-pendentes.
 
+### Pull Requests (para quem não tem acesso de escrita ao repo)
+
+Se você estiver trabalhando pelo seu fork, após uma quantidade significativa de trabalho, talvez você decida levar as suas contribuições para nosso repositório de fato. Para isso, crie um Pull Request sempre após alguns commits. Trate o Pull Request como se fosse um conjunto de commits que alcancem um objetivo maior. Exemplo: uma série de commits resolve conflitos e traduções nos arquivos da página principal do site. 
+
+Não espere para fazer o Pull Request quando terminar todos os conflitos da branch, isso pode gerar mais conflitos, especialmente se forem muitos commits!
+
 ### Exemplo 1 de Resolução de Conflito 
 
 Linhas 32-36 do código na imagem abaixo.
@@ -44,6 +50,6 @@ Conflito resolvido! Mas repare que nesse mesmo arquivo, há mais conflitos. Idea
 
 ## Passo 4 do [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
 
-Quando você resolver todos os conflitos e conseguir o rodar o site localmente, deve revisar todos os arquivos e seções do site, verificando se tudo parece bom pelo navegador também. Não sinta que esse passo é desnecessário, pois é o que vai fazer com que nosso site permaneça detalhadamente bem feito. Peça ajuda de outros membros e colaboradores, ou até mesmo de pessoas que você conheça e seriam boas de revisar textos e/ou código web.
+Quando você resolver todos os conflitos e conseguir rodar o site localmente, deve revisar todos os arquivos e seções do site, verificando se tudo parece bom pelo navegador também. Não sinta que esse passo é desnecessário, pois é o que vai fazer com que nosso site permaneça detalhadamente bem feito. Peça ajuda de outros membros e colaboradores, ou até mesmo de pessoas que você conheça e seriam boas de revisar textos e/ou código web.
 
-Após a revisão, você deve prosseguir para o próximo passo do ciclo básico de desenvolvimento.
+Após a revisão e melhorias no código, você deve se certificar de que ele está apresentável para ser colocado no ar (dê uma última olhada rápida), e então terminar de fazer os commits (e pull requests caso aplicável). Por fim, passe para o próximo passo do ciclo de desenvolvimento.
