@@ -5,7 +5,7 @@
 ## Passo 3 do [ciclo básico de desenvolvimento](https://github.com/PrivacidadeDigital/privacidade.digital/wiki/Ciclo-b%C3%A1sico-de-desenvolvimento)
 
 * Após os passos 1-2 do ciclo, a branch `conflitos-pendentes` estará cheia de conflitos e textos em Inglês. 
-* **Caso não tenha acesso de escrita ao repositório, faça um fork do mesmo antesde prosseguir**.
+* **Caso não tenha acesso de escrita ao repositório, faça um fork do mesmo antes de prosseguir, e siga o guia fazendo as modificações no fork**.
 * Você deve visitar os arquivos um por um para verificar se existe textos em Inglês, erros, e conflitos. 
 * Caso você mesmo tenha realizado os passos 1-2, talvez você saiba exatamente quais arquivos você deve modificar e não precisará visitá-los um por um.
 * O conflito estará visualmente representado no VSCode/VSCodium: a parte verde é o código que já estava no Privacidade Digital e a parte azul é o código do PrivacyTools que entrou em conflito com o nosso.
