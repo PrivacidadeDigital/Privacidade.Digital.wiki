@@ -33,4 +33,4 @@ Nesse caso, nós não iremos modificar nenhum conteúdo, porque a parte azul nã
 
 [![Screenshot-from-2020-06-10-19-24-24.png](https://i.postimg.cc/13jdT2d5/Screenshot-from-2020-06-10-19-24-24.png)](https://postimg.cc/PC1Kv3hB)
 
-Conflito resolvido!
+Conflito resolvido! Mas repare que nesse mesmo arquivo, há mais conflitos. Idealmente, iremos resolver todos os conflitos num arquivo antes de fazer um commit e partir para o próximo arquivo. Mas para razões de tempo e para esta guia, irei fazer o commit desse conflito resolvido para que você dê uma olhada: [commit 129a5501b42d8e3f7d4dc2d1c0ea3c9a8453e259](https://github.com/PrivacidadeDigital/privacidade.digital/commit/129a5501b42d8e3f7d4dc2d1c0ea3c9a8453e259). Tentarei fazer o mesmo nos próximos exemplos.
