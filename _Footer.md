@@ -4,6 +4,8 @@
 
 Email: <a href="mailto:contato@privacidade.digital">contato@privacidade.digital</a>
 
+Grupo/Chat Matrix: <a href="https://matrix.to/#/#privacidade.digital-geral:matrix.org">#privacidade.digital-geral:matrix.org</a>
+
 Mastodon: <a href="https://mastodon.social/@PrivacidadeJa">@PrivacidadeJa@mastodon.social</a>
 
-Outros métodos de contato: <a href="https://www.privacidade.digital/sobre/">https://www.privacidade.digital/sobre/</a>
+Sobre Nós & Outros Métodos de Contato: <a href="https://www.privacidade.digital/sobre/">https://www.privacidade.digital/sobre/</a>
