@@ -2,12 +2,14 @@ O melhor método de reportar problemas e sugerir mudanças é através dos Issue
 
 Clique em [Issues](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/) para entrar na lista de Issues, e depois no botão `New issue` para criar o post. Você poderá escolher dentre os seguintes assuntos:
 
-* Sugestão de Software – Sugira nova recomendação de software que melhora a privacidade. 
-* Remoção de Software – Sugira a remoção de uma recomendação de software que esteja desatualizado, inseguro, ou ruim em geral. 
-* Sugestão de Novidade – Sugira uma novidade/seção/página para o site. 
-* Correção de Conteúdo – Avise sobre qualquer informação que esteja errada ou desatualizada no site. 
-* Problema do Site – Avise sobre um bug presente no site (NÃO RELACIONADO AO CONTEÚDO). 
+* [Sugestão de Software](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new?labels=Software+Sugest%C3%A3o&template=1_Software_Suggestion.md&title=%F0%9F%86%95+Sugest%C3%A3o+de+Software+%7C+) – Sugira nova recomendação de software que melhora a privacidade. 
+* [Remoção de Software](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new?labels=Software+Remo%C3%A7%C3%A3o+Sugest%C3%A3o&template=2_Software_Removal.md&title=%E2%9D%8C+Remo%C3%A7%C3%A3o+de+Software+%7C+) – Sugira a remoção de uma recomendação de software que esteja desatualizado, inseguro, ou ruim em geral. 
+* [Sugestão de Novidade](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new?labels=Melhoria+Sugest%C3%A3o&template=3_Feature_Suggestion.md&title=%E2%9C%A8+Sugest%C3%A3o+de+Novidade+%7C+) – Sugira uma novidade/seção/página para o site. 
+* [Correção de Conteúdo](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new?labels=Corre%C3%A7%C3%A3o&template=4_Content_Correction.md&title=%F0%9F%93%9D+Corre%C3%A7%C3%A3o+%7C+) – Avise sobre qualquer informação que esteja errada ou desatualizada no site. 
+* [Problema do Site](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new?labels=Site+Problema+Bug&template=5_Website_Issues.md&title=%F0%9F%8C%90+Problema+do+Site+%7C+) – Avise sobre um bug presente no site (NÃO RELACIONADO AO CONTEÚDO). 
+
+Você então deverá seguir as instruções contidas no próprio editor do Issue, como por exemplo indicar se você tem alguma relação com o time de desenvolvimento do software que está recomendando, entre outros direcionamentos.
 
 Caso nenhum dos assuntos acima se enquadre no que você deseja postar, você pode [criar um Issue diretamente](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new) ou entrar em contato com a nossa comunidade para discutir o assunto em detalhes.
 
-**Nota:** Repare que este é um método público de contribuir. Isso é feito em prol da transparência do projeto.
+**Nota:** Repare que este é um método público de contribuir. Isso é feito em prol da transparência do projeto, então evite divulgar informações pessoais, e seguir as outras regras do nosso código de conduta.
