@@ -8,6 +8,6 @@ Clique em [Issues](https://github.com/PrivacidadeDigital/Privacidade.Digital/iss
 * Correção de Conteúdo – Avise sobre qualquer informação que esteja errada ou desatualizada no site. 
 * Problema do Site – Avise sobre um bug presente no site (NÃO RELACIONADO AO CONTEÚDO). 
 
-Caso nenhum dos assuntos acima se enquadre no que você deseja postar, você pode [criar um Issue diretamente]((https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new)) ou entrar em contato com a nossa comunidade para discutir o assunto em detalhes.
+Caso nenhum dos assuntos acima se enquadre no que você deseja postar, você pode [criar um Issue diretamente](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new) ou entrar em contato com a nossa comunidade para discutir o assunto em detalhes.
 
 **Nota:** Repare que este é um método público de contribuir. Isso é feito em prol da transparência do projeto.
