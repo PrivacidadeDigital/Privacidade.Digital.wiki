@@ -12,4 +12,4 @@ Você então deverá seguir as instruções contidas no próprio editor do Issue
 
 Caso nenhum dos assuntos acima se enquadre no que você deseja postar, você pode [criar um Issue diretamente](https://github.com/PrivacidadeDigital/Privacidade.Digital/issues/new) ou entrar em contato com a nossa comunidade para discutir o assunto em detalhes.
 
-**Nota:** Repare que este é um método público de contribuir. Isso é feito em prol da transparência do projeto, então evite divulgar informações pessoais, e seguir as outras regras do nosso código de conduta.
+**Nota**: Repare que este é um método público de contribuir. Isso é feito em prol da transparência do projeto, então evite divulgar informações pessoais, e seguir as outras regras do nosso código de conduta.
