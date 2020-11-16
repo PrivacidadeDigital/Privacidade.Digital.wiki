@@ -10,6 +10,10 @@ Vamos agora explicar as branches consideradas "fixas" e dar uma breve passada no
 
 É a branch onde existem conflitos que precisam ser resolvidos antes de ser mesclada à `main`. Muito provavelmente haverá nela textos a serem traduzidos do Inglês, provenientes do projeto PrivacyTools. Os conflitos também não se limitarão ao conteúdo, podendo existir conflitos de arquivos, imagens, e partes técnicas do código-fonte, por exemplo.
 
+## Branch `revisando` ([link](https://github.com/PrivacidadeDigital/Privacidade.Digital/tree/revisando))
+
+Após a resolução de conflitos em `conflitos-pendentes`, o site é aperfeiçoado e revisado na branch `revisando` por todos os colaboradores frequentes ativos do momento.
+
 ## Passos do Ciclo Básico de Desenvolvimento
 
 1. Uma vez que a branch `conflitos-pendentes` esteja atualizada com a branch `main`, modificações feitas no [repositório do PrivacyTools.io](https://github.com/privacytools/privacytools.io/tree/master) são trazidas para a branch `conflitos-pendentes`, gerando inúmeros conflitos e textos a serem traduzidos do Inglês para o Português. 
